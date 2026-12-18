@@ -1,0 +1,4 @@
+__pycache__/
+.venv/
+registration_history.json
+processed_tuition_msgs.json
